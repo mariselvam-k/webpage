@@ -1,0 +1,583 @@
+/* .container {
+    width: 100%;
+}
+
+.creative {
+
+    background-color: rgb(232, 79, 193);
+    padding: 20px;
+}
+
+h1 {
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 50px;
+    color: rgb(253, 251, 251);
+    font-family: poppinsBold, sans-serif !important;
+    width: 37%;
+    margin: auto;
+    text-align: center;
+    padding: 20px;
+
+}
+
+.design {
+    font-style: normal;
+    font-weight: 400;
+    line-height: 26px;
+    color: rgb(255, 255, 255);
+    font-family: poppinsRegular, sans-serif !important;
+    font-size: 15px !important;
+    text-align: center;
+    padding: 20px;
+
+}
+
+.ptag {
+    font-style: normal;
+    font-weight: 400;
+    line-height: 26px;
+    color: rgb(255, 255, 255);
+    font-family: poppinsRegular, sans-serif !important;
+    font-size: 15px !important;
+    text-align: center;
+    padding: 20px;
+    width: 30%;
+    margin: auto;
+}
+
+.button {
+    text-align: center;
+}
+
+button {
+    font-family: poppinsRegular, sans-serif !important;
+    font-size: 15px !important;
+    background-color: rgb(163, 0, 122);
+    padding: 10px;
+    border-radius: 30px;
+    border: 2px solid rgb(244, 231, 231);
+    color: white;
+    text-align: center;
+    margin: auto;
+    justify-content: center;
+}
+
+.about {
+    background-color: rgb(255, 251, 251);
+    width: 100%;
+}
+
+h2 {
+    font-size: 28px;
+    font-weight: 600;
+    line-height: 40px;
+    color: rgb(196, 28, 243);
+    font-family: poppinsMedium, sans-serif !important;
+
+    margin: auto;
+    text-align: center;
+    padding: 20px;
+
+}
+
+h3 {
+    font-size: 28px;
+    font-weight: 600;
+    line-height: 40px;
+    color: rgb(16, 16, 16);
+    font-family: poppinsMedium, sans-serif !important;
+    padding: 20px;
+}
+
+.box {
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+}
+
+.logo {
+    width: 40%;
+    border-radius: 25px;
+
+}
+
+.menus {
+    width: 50%;
+    margin-right: 45px;
+    color: black;
+
+}
+
+p {
+    font-style: normal;
+    font-weight: 400;
+    line-height: 26px;
+    color: rgb(0, 0, 0);
+    font-family: poppinsRegular, sans-serif !important;
+    font-size: 15px !important;
+
+    padding: 20px;
+
+}
+
+
+.navbar {
+
+    position: sticky;
+    top: 0;
+}
+
+ul {
+
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #333;
+
+}
+
+li {
+    float: left;
+}
+
+li a {
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 40px;
+    font-family: poppinsMedium, sans-serif !important;
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+li a:hover {
+    background-color: #111;
+} */
+
+
+.section-1 {
+    background-image: url("/image/slide-01.jpg");
+    background-repeat: no-repeat;
+}
+
+.Get_ready {
+    font-size: 30px;
+    font-weight: 800;
+    line-height: 50px;
+    color: white;
+    font-family: sans-serif !important;
+    padding: 20px;
+
+
+}
+
+.red {
+    font-size: 30px;
+    font-weight: 800;
+    line-height: 50px;
+    color: rgb(253, 5, 5);
+    font-family: sans-serif !important;
+
+}
+
+.green {
+    font-size: 30px;
+    font-weight: 800;
+    line-height: 50px;
+    color: rgb(5, 253, 51);
+    font-family: sans-serif !important;
+}
+
+.bottomborder {
+    border-bottom: 4px solid white;
+    width: 10%;
+    border-radius: 5px;
+    position: relative;
+    left: 25px;
+}
+
+p {
+    font-style: normal;
+    font-weight: 400;
+    line-height: 26px;
+    color: white;
+    font-family: poppinsRegular, sans-serif !important;
+    font-size: 15px !important;
+    padding: 20px;
+}
+
+.discovermore {
+    font-family: poppinsRegular, sans-serif !important;
+    font-size: 15px !important;
+    background-color: rgb(8, 233, 75);
+    padding: 10px;
+    border-radius: 3px;
+    border: none;
+    color: white;
+    text-align: center;
+    margin: auto;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.button {
+    position: relative;
+    left: 20px;
+    margin-bottom: 30px;
+}
+
+.contactus {
+    font-family: poppinsRegular, sans-serif !important;
+    font-size: 15px !important;
+    background-color: rgb(253, 5, 5);
+    padding: 10px;
+    border-radius: 3px;
+    border: none;
+    color: white;
+    text-align: center;
+    margin: auto;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.section-2 {
+    margin-top: 2rem;
+}
+
+.box {
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    border: 2px solid rgb(212, 212, 212);
+    margin-bottom: 30px;
+}
+
+h4 {
+    font-size: 20px !important;
+    font-weight: 700 !important;
+    line-height: 50px !important;
+    color: rgb(0, 0, 0);
+    font-family: poppinsMedium, sans-serif !important;
+
+}
+
+.sec2p {
+    font-style: normal;
+    font-weight: 400;
+    line-height: 26px;
+    color: rgb(0, 0, 0);
+    font-family: poppinsRegular, sans-serif !important;
+    font-size: 15px !important;
+    padding: 0;
+}
+
+.section-3 {
+    margin-top: 3rem;
+    background-image: url("/image/cta-bg.jpg");
+}
+
+.ctaimage {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.crypto {
+    font-size: 30px;
+    font-weight: 800;
+    line-height: 50px;
+    color: rgb(255, 255, 255);
+    font-family: sans-serif !important;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+.section-4 {
+    margin-top: 4rem;
+}
+
+.aboutus {
+    text-align: center;
+    font-size: 20px;
+    font-weight: 800;
+    line-height: 50px;
+    color: rgb(253, 5, 5);
+    font-family: sans-serif !important;
+    padding: 0;
+}
+
+.UsBetter {
+    font-size: 30px !important;
+    font-weight: 800;
+    line-height: 50px;
+    color: rgb(18, 17, 17);
+    font-family: sans-serif !important;
+    text-align: center;
+    padding: 0;
+}
+
+.WebDesign {
+    box-shadow: rgb(241, 241, 241) 1px 1px 8px 4px;
+    background: rgba(255, 255, 255, 0.7);
+    color: red;
+    border: none;
+}
+
+.Thankyou {
+    font-style: normal;
+    font-weight: 400;
+    line-height: 26px;
+    color: rgb(0, 0, 0);
+    font-family: poppinsRegular, sans-serif !important;
+    font-size: 15px !important;
+    padding: 0;
+}
+
+.Graphics {
+    position: relative;
+    left: 60px;
+    box-shadow: rgb(241, 241, 241) 1px 1px 8px 4px;
+    background: rgba(255, 255, 255, 0.7);
+    border: none;
+}
+
+.WebCoding {
+    position: relative;
+    left: 130px;
+    box-shadow: rgb(241, 241, 241) 1px 1px 8px 4px;
+    background: rgba(255, 255, 255, 0.7);
+    border: none;
+}
+
+.form-label {
+    color: white;
+}
+
+.form-control {
+    background-color: rgb(78, 78, 78) !important;
+    color: white;
+}
+
+.form-select {
+    background-color: rgb(78, 78, 78) !important;
+    color: white;
+}
+
+.greencolor {
+    color: rgb(32, 136, 102);
+}
+
+.section-5 {
+    margin-top: 4rem;
+    background-image: url("/image/calculator-bg.jpg");
+    height: 438px;
+
+}
+
+.text-center {
+    font-style: normal;
+    font-weight: 700;
+    line-height: 26px;
+    color: white;
+    font-family: poppinsMedium, sans-serif !important;
+    font-size: 20px !important;
+    margin-top: 30px;
+}
+
+.imagesec5 {
+    width: 480px;
+    position: relative;
+    top: -27px;
+}
+
+.section-6 {
+    margin-top: 4rem;
+}
+
+.Testimonial {
+    font-style: normal;
+    font-weight: 400;
+    line-height: 26px;
+    color: rgb(218, 34, 34);
+    font-family: poppinsRegular, sans-serif !important;
+    font-size: 15px !important;
+    padding: 0;
+    text-align: center;
+}
+
+.whatthey {
+    font-size: 30px !important;
+    font-weight: 800;
+    line-height: 50px;
+    color: rgb(18, 17, 17);
+    font-family: sans-serif !important;
+    text-align: center;
+    padding: 0;
+
+}
+
+.backgroundcolor {
+    box-shadow: rgb(241, 241, 241) 1px 1px 8px 4px;
+    background: rgba(255, 255, 255, 0.7);
+    border: none;
+}
+
+.imagequote {
+    width: 13%;
+    /* position: relative; */
+    padding: 12px;
+}
+
+.para {
+    font-style: normal;
+    font-weight: 400;
+    line-height: 23px;
+    color: rgb(0, 0, 0);
+    font-family: poppinsRegular, sans-serif !important;
+    font-size: 15px !important;
+    padding: 14px;
+}
+
+.nameAndrew {
+    font-style: normal;
+    font-weight: 700;
+    line-height: 26px;
+    color: rgb(0, 0, 0);
+    font-family: poppinsMedium, sans-serif !important;
+    font-size: 20px !important;
+    padding: 0 0 0 18px;
+}
+
+.porff {
+    font-style: normal;
+    font-weight: 400;
+    line-height: 26px;
+    color: rgb(24, 246, 160);
+    font-family: poppinsRegular, sans-serif !important;
+    font-size: 18px !important;
+    padding: 0 0 18px 18px
+}
+
+.backgroundcolor {
+    width: 70%;
+    margin: auto !important;
+    border-radius: 5px;
+    position: relative;
+    top: 30px;
+}
+
+.imagetestimonial {
+    width: 215px;
+}
+.section-7{
+    margin-top: 4rem;
+}
+.pagination{
+    justify-content: center;
+}
+
+
+@media (max-width: 320px) {
+    .section-5 {
+        height: auto;
+    }
+
+    .section-4 {
+        display: none;
+    }
+
+    .imagesec5 {
+        width: 100%;
+        margin: auto;
+    }
+
+    .ctaimage {
+        display: inline;
+    }
+
+    .imagehome {
+        width: 120px;
+    }
+
+    .section-1,
+    .container {
+        overflow: hidden;
+    }
+
+    .imagesec5 {
+        position: static;
+    }
+
+    .imagetestimonial {
+        width: 180px;
+        margin: auto;
+    }
+      .navbar-dark .navbar-nav .nav-link.active {
+        color: black;
+    }
+}
+
+@media (max-width: 576px) {
+    .section-5 {
+        height: auto;
+    }
+
+    .imagesec5 {
+        width: 100%;
+        margin: auto;
+    }
+
+    .section-4 {
+        display: none;
+    }
+
+    .imagetestimonial {
+        width: 180px;
+        margin: auto;
+    }
+
+}
+
+@media (max-width: 768px) {
+    .section-5 {
+        height: auto;
+    }
+
+    .imagesec5 {
+        width: 100%;
+        margin: auto;
+    }
+}
+
+
+.hamburgerbutton {
+    background-color: rgb(96, 87, 87);
+    width: 40px;
+    border: 4px solid whitesmoke;
+    border-radius: 3px;
+}
+
+.decoration {
+    border: 2px solid white;
+    border-radius: 3px;
+    margin-top: 1px;
+    margin-bottom: 1px;
+
+}
+
+
+@media (min-width: 992px) {
+    .hamburgerbutton {
+        display: none;
+    }
+
+  
+}
+
+@media (min-width: 1200px) {}
+
+@media (min-width: 1400px) {}
